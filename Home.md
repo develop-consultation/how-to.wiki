@@ -10,7 +10,8 @@ GitHubに作成されたリポジトリ（保存庫のようなもの）は、�
 ※詳細については、[Organizationとは](https://tonari-it.com/github-organization/)参照。
 ## 使い方
 ### 事前準備
-* gitインストール
+* gitインストール<br>
+→[公式サイト](https://git-scm.com/)よりダウンロード
 * エディタのインストール<br>
 →vs codeなど
 ### リポジトリの作成〜削除
