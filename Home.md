@@ -87,8 +87,8 @@ vsCodeでやる場合<br>
 
 ```
 ①git add <ファイル>
-②git commit <コメント>
-③git commit <対象ブランチ>
+②git commit -m <コメント>
+③git push <対象ブランチ>
 ```
 ![vsCodeでgitにファイル追加](https://user-images.githubusercontent.com/15711628/159698466-6c44586a-54e7-4e4f-8435-c2c8e1e0ccae.jpg)<br>
 
